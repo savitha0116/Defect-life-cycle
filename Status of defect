@@ -1,0 +1,7 @@
+                            The status of defect when the developer accepts the defect and starts
+Once the developer reviews the defect and agrees that it is valid, the status moves from Open to In Progress.
+Common flow:
+New / Logged → Defect is reported
+Open → Tester or lead confirms it is a valid defect
+Assigned → Assigned to a developer
+In Progress → Developer starts working on the fix
