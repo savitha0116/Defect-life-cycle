@@ -1,0 +1,8 @@
+                                  A defect and found
+If a tester verifies the defect after the developer claims it is fixed and finds that the issue still exists, the tester should change the defect status Reopened
+Because:
+The developer marked the defect as Fixed
+The tester retested the functionality
+The defect did NOT behave as expected
+The issue still exists or reappears
+Therefore, the defect is not resolved
