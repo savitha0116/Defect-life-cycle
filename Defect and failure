@@ -1,11 +1,11 @@
                                       Difference between Defect and Failure with examples.
-| **Aspect**           | **Defect**                                                                    | **Failure**                                                           |
+|      Aspect          |                   Defect                                                      |                     Failure                                           
 | -------------------- | ----------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| **Meaning**          | A flaw, bug, or error in the software code, design, requirement, or document. | When the software behaves incorrectly at runtime due to a defect.     |
-| **Where it exists?** | Exists in the **code or design** before execution.                            | Appears **while executing the software**.                             |
-| **Detection by**     | Usually found by **developers or testers** during development/testing.        | Usually found by **end users or testers** when using the application. |
-| **Visibility**       | May not always be visible until triggered.                                    | Visible and noticeable as incorrect output or system malfunction.     |
-| **Relationship**     | A defect may cause a failure **if executed**.                                 | A failure is the **result** of one or more defects.                   |
+| Meaning              | A flaw, bug, or error in the software code, design, requirement, or document. | When the software behaves incorrectly at runtime due to a defect.     |
+| Where it exists?     | Exists in the **code or design** before execution.                            | Appears,while executing the software.                                 |
+| Detection by         | Usually found by **developers or testers** during development/testing.        | Usually found by **end users or testers** when using the application. |
+| Visibility           | May not always be visible until triggered.                                    | Visible and noticeable as incorrect output or system malfunction.     |
+| Relationship         | A defect may cause a failure **if executed**.                                 | A failure is the **result** of one or more defects.                   |
 
 Example: Calculator Application
 Defect:
