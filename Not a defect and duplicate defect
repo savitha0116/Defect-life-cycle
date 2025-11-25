@@ -1,0 +1,18 @@
+                                                  Not a Defect and Duplicate Defect
+
+| **Concept**          | **Not a Defect**                                                                                                        | **Duplicate Defect**                                                                             |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| **Meaning**          | The reported issue is **not actually a defect**. The behavior is correct as per requirement/design.                     | The same defect has been reported **more than once** by the same tester or different testers.    |
+| **Reason**           | Happens due to misunderstanding of requirements, incorrect testing assumptions, or expected behavior mistaken as a bug. | Happens when a tester is unaware that the issue is already logged in the defect tracking system. |
+| **Developer Action** | Developer marks it "**Not a Defect**" or "**Working as Expected**".                                                     | Developer marks it "**Duplicate**" and links it to the already existing defect.                  |
+| **Fix Required?**    |  No fix needed (because it's not a real issue).                                                                         | No additional fix needed (fix will come from the original defect).                             |
+| **Tester Mistake?**  | Not always. It may be due to unclear requirements.                                                                      | Usually an oversight; the tester didn’t check existing defect list.                              |
+  
+             Not a Defect
+Example: Expected behavior misunderstood
+Reported Issue: Search results show only 10 products, but tester expected all products.
+Actual Design: UI is designed to show only 10 products per page (pagination feature).
+            Duplicate Defect
+Example: Multiple testers reporting same bug
+Tester A logs: BUG-200: "App crashes when clicking on Profile page"
+Tester B logs the same issue later: BUG-245: "Crash on clicking Profile page"
